@@ -9,11 +9,11 @@ export function DailyVerse() {
   if (!verse) return null;
 
   return (
-    <figure>
-      <blockquote className="text-pretty">{verse.text}</blockquote>
-      <figcaption className="text-muted-foreground">
-        {verse.reference}
-      </figcaption>
+    <figure className="animate-in duration-700 fade-in motion-reduce:animate-none">
+      <blockquote className="text-pretty text-muted-foreground">
+        “{verse.text}”
+      </blockquote>
+      <figcaption className="mt-1">{verse.reference}</figcaption>
     </figure>
   );
 }
